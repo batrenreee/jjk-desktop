@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:34:15.808Z",
+  "updatedAt": "2026-12-24T18:52:05.303Z",
   "sources": [
     {
       "name": "Crunchyroll News",
@@ -50,7 +50,7 @@
       "img": "img/characters/yuji.webp",
       "excerpt": "Crunchyroll News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
       "readTime": 1,
-      "popularity": 87,
+      "popularity": 86,
       "url": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
       "auto": true,
       "content": [
